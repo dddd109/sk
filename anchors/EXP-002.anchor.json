@@ -5,13 +5,18 @@
   "freeze_event_id": "FRZ-1ba8aac1-c8b0-4ba3-b6b5-04b556d7fa86",
   "freeze_index_sha256": "04ebd16f416acb9ec31e82a83d5c14ca44d8b410d9a39d902a11d46da1ec87eb",
   "git_commit_sha": "8a7f56393248973da767061d863a96a31acebf26",
-  "commit_signature_status": "GOOD (ssh-ed25519, verified locally)",
-  "remote_repository": null,
-  "remote_ref": null,
-  "remote_verified_at": "PENDING_PUSH",
-  "remote_verified_at_source": "not_yet_pushed",
-  "remote_evidence": null,
-  "anchor_local_time": "2026-11-28T08:35:00Z",
-  "anchored_by": "anchor_exp.py (manual remote step)",
-  "trust_note": "PENDING_PUSH：尚未推送，因此没有服务方时间。该锚定当前只证明内容已被签名提交，不构成外部时间证明。推送并回填 GitHub verification.verified_at 后才成立。"
+  "remote_repository": "git@github.com:dddd109/sk.git",
+  "remote_ref": "origin/main",
+  "remote_verified_at": "UNAVAILABLE",
+  "remote_verified_at_source": "github_commits_api_verification_verified_false",
+  "remote_verification": {
+    "verified": false,
+    "reason": "unknown_key",
+    "verified_at": null,
+    "checked_at_local": "2026-11-28T09:09:38.986046Z",
+    "note": "GitHub commits API 对 8a7f563 与 9fff8dd 均返回 verified=false / reason=unknown_key。提交对象内含 SSH 签名，但 GitHub 未把该公钥认定为签名密钥。"
+  },
+  "remote_evidence": "https://github.com/dddd109/sk/commit/8a7f56393248973da767061d863a96a31acebf26",
+  "anchor_status": "PUSHED_BUT_UNVERIFIED",
+  "trust_note": "已推送到 GitHub，但签名未被 GitHub 验证（unknown_key）。因此：\n  1. 可证明内容在推送时到达服务方（远端 ref 存在且 SHA 一致）；\n  2. 不能证明提交由持钥人签发；\n  3. 无 verified_at，不构成外部时间证明，也不证明冻结早于任何 RUN。\n修复路径：在 GitHub 账户 Settings → SSH and GPG keys 中把该公钥以 Signing Key 类型登记，重新签名提交并推送，再取 verified_at。"
 }
