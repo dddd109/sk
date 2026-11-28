@@ -1,0 +1,17 @@
+{
+  "anchor_type": "SIGNED_REMOTE_COMMIT",
+  "exp_id": "EXP-002",
+  "exp_sha256": "efa51b236fd1d42383356a964acd3f2943e9d5785cd2ab0ae54e17676d46d54e",
+  "freeze_event_id": "FRZ-1ba8aac1-c8b0-4ba3-b6b5-04b556d7fa86",
+  "freeze_index_sha256": "04ebd16f416acb9ec31e82a83d5c14ca44d8b410d9a39d902a11d46da1ec87eb",
+  "git_commit_sha": "8a7f56393248973da767061d863a96a31acebf26",
+  "commit_signature_status": "GOOD (ssh-ed25519, verified locally)",
+  "remote_repository": null,
+  "remote_ref": null,
+  "remote_verified_at": "PENDING_PUSH",
+  "remote_verified_at_source": "not_yet_pushed",
+  "remote_evidence": null,
+  "anchor_local_time": "2026-11-28T08:35:00Z",
+  "anchored_by": "anchor_exp.py (manual remote step)",
+  "trust_note": "PENDING_PUSH：尚未推送，因此没有服务方时间。该锚定当前只证明内容已被签名提交，不构成外部时间证明。推送并回填 GitHub verification.verified_at 后才成立。"
+}
