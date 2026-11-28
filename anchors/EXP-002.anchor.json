@@ -7,16 +7,28 @@
   "git_commit_sha": "8a7f56393248973da767061d863a96a31acebf26",
   "remote_repository": "git@github.com:dddd109/sk.git",
   "remote_ref": "origin/main",
-  "remote_verified_at": "UNAVAILABLE",
-  "remote_verified_at_source": "github_commits_api_verification_verified_false",
+  "remote_verified_at": "2026-11-28T09:29:04Z",
+  "remote_verified_at_source": "github_commits_api_verification_verified_at",
   "remote_verification": {
-    "verified": false,
-    "reason": "unknown_key",
-    "verified_at": null,
-    "checked_at_local": "2026-11-28T09:09:38.986046Z",
-    "note": "GitHub commits API 对 8a7f563 与 9fff8dd 均返回 verified=false / reason=unknown_key。提交对象内含 SSH 签名，但 GitHub 未把该公钥认定为签名密钥。"
+    "verified": true,
+    "reason": "valid",
+    "verified_at": "2026-11-28T09:29:04Z",
+    "checked_at_local": "2026-11-28T09:30:00Z",
+    "commits_checked": {
+      "8a7f563": "2026-11-28T09:29:04Z",
+      "9fff8dd": "2026-11-28T09:29:19Z",
+      "4e205ad": "2026-11-28T09:29:19Z"
+    }
   },
-  "remote_evidence": "https://github.com/dddd109/sk/commit/8a7f56393248973da767061d863a96a31acebf26",
-  "anchor_status": "PUSHED_BUT_UNVERIFIED",
-  "trust_note": "已推送到 GitHub，但签名未被 GitHub 验证（unknown_key）。因此：\n  1. 可证明内容在推送时到达服务方（远端 ref 存在且 SHA 一致）；\n  2. 不能证明提交由持钥人签发；\n  3. 无 verified_at，不构成外部时间证明，也不证明冻结早于任何 RUN。\n修复路径：在 GitHub 账户 Settings → SSH and GPG keys 中把该公钥以 Signing Key 类型登记，重新签名提交并推送，再取 verified_at。"
+  "remote_evidence": "https://github.com/ddd109/sk/commit/8a7f56393248973da767061d863a96a31acebf26",
+  "anchor_status": "ANCHORED_POST_HOC",
+  "applies_to_new_runs": true,
+  "applies_to_run_202": false,
+  "temporal_finding": {
+    "frozen_at": "2026-11-18T11:11:09.708624Z",
+    "run_202_started_at": "2026-11-18T11:11:09.756392Z",
+    "remote_verified_at": "2026-11-28T09:29:04Z",
+    "conclusion": "remote_verified_at (2026-11-28T09:29:04Z) 晚于 RUN-202 的 started_at (2026-11-18T11:11:09Z) 约 10 天。因此本锚定只能证明该内容最迟在 2026-11-28 已存在于 GitHub，不能证明它在 RUN-202 开始之前已冻结。R RUN-202 的历史时序证据无法通过事后锚定补救 —— 与裁定一致。"
+  },
+  "trust_note": "签名已由 GitHub 验证（verified=valid）。可用于【后续新 RUN】的锚定前置。\n但对 RUN-202 无效：verified_at 晚于 RUN-202 started_at，属事后锚定，不能回溯证明冻结早于运行。\n另外，GitHub verified_at 是【服务方验证该签名的时刻】，既不是提交创建时间，也不是推送时间，更不是第三方 TSA 签发时间。"
 }
